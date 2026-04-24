@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "createparabellum:bullet_casing"
+    },
+    {
+      "item": "create:copper_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "createparabellum:copper_round"
+    }
+  ]
+}

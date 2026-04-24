@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "createparabellum:bullet_casing"
+    },
+    {
+      "item": "minecraft:disc_fragment_5"
+    }
+  ],
+  "results": [
+    {
+      "id": "createparabellum:sonic_round"
+    }
+  ]
+}

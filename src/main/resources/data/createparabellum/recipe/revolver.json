@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#N=",
+    "/L "
+  ],
+  "key": {
+    "#": {
+      "item": "create:precision_mechanism"
+    },
+    "N": {
+      "item": "createparabellum:cylinder"
+    },
+    "=": {
+      "item": "create:andesite_alloy"
+    },
+    "/": {
+      "item": "minecraft:stick"
+    },
+    "L": {
+      "item": "minecraft:lever"
+    }
+  },
+  "result": {
+    "id": "createparabellum:revolver"
+  }
+}

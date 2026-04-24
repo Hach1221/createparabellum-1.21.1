@@ -1,0 +1,32 @@
+{
+  "revolver_fire": {
+    "subtitle": "subtitles.createparabellum.revolver_fire",
+    "sounds": [
+      "createparabellum:revolver_fire"
+    ]
+  },
+  "revolver_load": {
+    "subtitle": "subtitles.createparabellum.revolver_load",
+    "sounds": [
+      "createparabellum:revolver_load"
+    ]
+  },
+  "revolver_unload_one": {
+    "subtitle": "subtitles.createparabellum.revolver_unload_one",
+    "sounds": [
+      "createparabellum:revolver_unload_one"
+    ]
+  },
+  "revolver_dry_fire": {
+    "subtitle": "subtitles.createparabellum.revolver_dry_fire",
+    "sounds": [
+      "createparabellum:revolver_dry_fire"
+    ]
+  },
+  "revolver_fire_sonic": {
+    "subtitle": "subtitles.createparabellum.revolver_fire_sonic",
+    "sounds": [
+      "createparabellum:revolver_fire_sonic"
+    ]
+  }
+}

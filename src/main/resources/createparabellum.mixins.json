@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.hachirouwu.createparabellum.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "createparabellum.refmap.json",
+  "client": [
+    "HumanoidModelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}

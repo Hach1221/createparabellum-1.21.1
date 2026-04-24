@@ -1,0 +1,15 @@
+{
+    "item.createparabellum.copper_round": "Copper Round",
+    "item.createparabellum.zinc_round": "Zinc Round",
+    "item.createparabellum.scrap_round": "Scrap Round",
+    "item.createparabellum.hellfire_round": "Hellfire Round",
+    "item.createparabellum.tranquilizer_round": "Tranquilizer Round",
+    "item.createparabellum.sonic_round": "Sonic Round",
+    "item.createparabellum.bullet_casing": "Bullet Casing",
+    "item.createparabellum.cylinder": "Cylinder",
+    "item.createparabellum.revolver": "Revolver",
+    "creativetab.createparabellum.parabellum_tab": "Create: Parabellum",
+    "tooltip.createparabellum.cylinder.contents": "Cylinder Content",
+    "death.attack.bullet": "%1$s was shot by %2$s",
+    "death.attack.bullet.item": "%1$s was shot by %2$s using %3$s"
+}

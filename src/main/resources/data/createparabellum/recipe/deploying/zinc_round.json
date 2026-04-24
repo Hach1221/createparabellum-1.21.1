@@ -1,0 +1,16 @@
+{
+  "type": "create:deploying",
+  "ingredients": [
+    {
+      "item": "createparabellum:bullet_casing"
+    },
+    {
+      "item": "create:zinc_nugget"
+    }
+  ],
+  "results": [
+    {
+      "id": "createparabellum:zinc_round"
+    }
+  ]
+}
